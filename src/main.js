@@ -76,7 +76,7 @@ function showMatrixRainScreen() {
     <canvas id="matrix-bg"></canvas>
 
     <div class="matrix-message">
-      <h1>WAKE UP, ВАДИК ...</h1>
+      <h1>WAKE UP...</h1>
       <p>THE MATRIX HAS YOU</p>
     </div>
   `;
@@ -146,7 +146,7 @@ function startMatrixRain() {
   
     message.innerHTML = `
       <h1>СИСТЕМА ВЗЛОМАНА</h1>
-      <p>ВАДИК, ДОСТУП ПОЛУЧЕН...</p>
+      <p>ДОСТУП ПОЛУЧЕН...</p>
   
       <button class="matrix-button reboot-button">
         REBOOT
